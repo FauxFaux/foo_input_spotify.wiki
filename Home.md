@@ -1,0 +1,1 @@
+Welcome to the foo_input_spotify wiki!
